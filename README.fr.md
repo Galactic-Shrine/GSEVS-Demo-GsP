@@ -14,6 +14,8 @@ Présente la bibliothèque de paquets GsP par des exemples.
 
 **Statut :** Démonstration, non destinée à la production. Sources non publiées.
 
+**Crédit du projet :** ⋞Galactic-Shrine⋟.
+
 ## Documentation
 
 - [Compiler le projet](Documentation/Compilation.fr.md)
@@ -22,10 +24,8 @@ Présente la bibliothèque de paquets GsP par des exemples.
 ## Contributeurs
 
 <!-- ALL-CONTRIBUTORS-LIST:START -->
-<table><tbody><tr><td align="center"><a href="https://github.com/Galactic-Shrine"><img src="https://avatars.githubusercontent.com/u/28544121?v=4" width="80" alt="⋞Galactic-Shrine⋟"><br><sub><b>⋞Galactic-Shrine⋟</b></sub></a><br><span title="Code">💻</span></td></tr></tbody></table>
+<table><tbody><tr><td align="center"><a href="https://github.com/GsKizuna"><img src="https://avatars.githubusercontent.com/u/2974534?v=4" width="80" alt="GsKizuna"><br><sub><b>GsKizuna</b></sub></a><br><span title="Code">💻</span></td></tr></tbody></table>
 <!-- ALL-CONTRIBUTORS-LIST:END -->
-
-Projet par **⋞Galactic-Shrine⋟**.
 
 ## Licence
 

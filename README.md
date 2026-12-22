@@ -14,6 +14,8 @@ Demonstrates the GsP pack library through concrete examples.
 
 **Status:** Demonstration, not for production. Source has not been published.
 
+**Project credit:** ⋞Galactic-Shrine⋟.
+
 ## Documentation
 
 - [Build the project](Documentation/Build.md)
@@ -22,10 +24,8 @@ Demonstrates the GsP pack library through concrete examples.
 ## Contributors
 
 <!-- ALL-CONTRIBUTORS-LIST:START -->
-<table><tbody><tr><td align="center"><a href="https://github.com/Galactic-Shrine"><img src="https://avatars.githubusercontent.com/u/28544121?v=4" width="80" alt="⋞Galactic-Shrine⋟"><br><sub><b>⋞Galactic-Shrine⋟</b></sub></a><br><span title="Code">💻</span></td></tr></tbody></table>
+<table><tbody><tr><td align="center"><a href="https://github.com/GsKizuna"><img src="https://avatars.githubusercontent.com/u/2974534?v=4" width="80" alt="GsKizuna"><br><sub><b>GsKizuna</b></sub></a><br><span title="Code">💻</span></td></tr></tbody></table>
 <!-- ALL-CONTRIBUTORS-LIST:END -->
-
-Project by **⋞Galactic-Shrine⋟**.
 
 ## License
 
