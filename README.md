@@ -12,7 +12,7 @@ Repository: `GSEVS-Demo-GsP`
 
 Demonstrates the GsP pack library through concrete examples.
 
-**Status:** Demonstration, not for production. Source has not been published.
+**Status:** Demonstration, not for production.
 
 **Project credit:** ⋞Galactic-Shrine⋟.
 

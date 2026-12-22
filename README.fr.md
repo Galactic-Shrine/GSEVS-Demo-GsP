@@ -12,7 +12,7 @@ Dépôt : `GSEVS-Demo-GsP`
 
 Présente la bibliothèque de paquets GsP par des exemples.
 
-**Statut :** Démonstration, non destinée à la production. Sources non publiées.
+**Statut :** Démonstration, non destinée à la production.
 
 **Crédit du projet :** ⋞Galactic-Shrine⋟.
 
