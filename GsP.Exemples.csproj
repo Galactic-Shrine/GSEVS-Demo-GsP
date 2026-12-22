@@ -1,0 +1,25 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFrameworks>$(Frameworks)</TargetFrameworks>
+    <Product>$(AssemblyName.Replace(".",  " ")) $(Product)</Product>
+    <AssemblyTitle>$(Product)</AssemblyTitle>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <AssemblyVersion>1.0.0.8</AssemblyVersion>
+    <BaseOutputPath>..\..\..\Build\Démonstrations\$(AssemblyName)\</BaseOutputPath>
+    <RootNamespace>GalacticShrine.Demo.GsP.Exemples</RootNamespace>
+    <Configurations>Debug;Patch Correctif;Minor;Major;Release</Configurations>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\Dll\GalacticShrine\GalacticShrine.csproj" />
+    <ProjectReference Include="..\..\Dll\GalacticShrine.Configuration\GalacticShrine.Configuration.csproj" />
+      <ProjectReference Include="..\..\Dll\GalacticShrine.Pack\GalacticShrine.Pack.csproj" />
+      <ProjectReference Include="..\..\Dll\GalacticShrine.Configuration.Pack\GalacticShrine.Configuration.Pack.csproj" />
+      <ProjectReference Include="..\..\Dll\GalacticShrine.Compression\GalacticShrine.Compression.csproj" />
+      <ProjectReference Include="..\..\Dll\GalacticShrine.Securite\GalacticShrine.Securite.csproj" />
+  </ItemGroup>
+
+</Project>
